@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVALON INVESTMENT — Usimamizi wa Biashara & Uwakala Tanzania</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        /* Header & Navigation */
+        header {
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #38bdf8;
+        }
+        .logo span {
+            color: #ffffff;
+        }
+        .nav-btn {
+            background-color: #0284c7;
+            color: #ffffff;
+            padding: 0.6rem 1.4rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .nav-btn:hover {
+            background-color: #0369a1;
+        }
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 5rem 5%;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .hero p {
+            font-size: 1.15rem;
+            color: #cbd5e1;
+            max-width: 650px;
+            margin: 0 auto 2rem auto;
+        }
+        .cta-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 0.9rem 2rem;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.05rem;
+            transition: transform 0.2s, background 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #7dd3fc;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+            padding: 0.9rem 2rem;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.05rem;
+            transition: background 0.3s;
+        }
+        .btn-secondary:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+        /* Services Section */
+        .services {
+            padding: 4.5rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .section-title h2 {
+            font-size: 2rem;
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+        }
+        .section-title p {
+            color: #64748b;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid #0284c7;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            color: #0f172a;
+        }
+        .card p {
+            color: #475569;
+            font-size: 0.95rem;
+        }
+        /* Why Us Section */
+        .features {
+            background-color: #e2e8f0;
+            padding: 4rem 5%;
+            text-align: center;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 2rem auto 0 auto;
+        }
+        .feature-item h4 {
+            font-size: 1.1rem;
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+        }
+        .feature-item p {
+            color: #475569;
+            font-size: 0.9rem;
+        }
+        /* Footer */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 2.5rem 5%;
+        }
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.85rem; }
+            .logo { font-size: 1.15rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">AVALON <span>INVESTMENT</span></div>
+        <a href="https://avalon-business-management-3.onrender.com" class="nav-btn">Ingia Kwenye Mfumo</a>
+    </header>
+
+    <section class="hero">
+        <h1>Simamia Biashara Zako Zote Kwenye Mfumo Mmoja wa Kisasa</h1>
+        <p>Fuatilia miamala ya uwakala, mauzo, stoo (stock), na faida ya biashara yako muda wowote na mahali popote nchini Tanzania.</p>
+        <div class="cta-group">
+            <a href="https://avalon-business-management-3.onrender.com" class="btn-primary">Ingia / Anza Kutumia App</a>
+            <a href="#huduma" class="btn-secondary">Angalia Huduma Zetu</a>
+        </div>
+    </section>
+
+    <section class="services" id="huduma">
+        <div class="section-title">
+            <h2>Biashara Tunazosimamia</h2>
+            <p>Mfumo umeundwa mahususi kukidhi mahitaji ya kila sekta ya biashara yako</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Uwakala & Miamala ya Fedha</h3>
+                <p>Rekodi na hakiki miamala ya M-Pesa, Tigo Pesa, Airtel Money, HaloPesa, na mabenki (CRDB, NMB) kwa urahisi na kujua salio halisi la laini na keshi.</p>
+            </div>
+            <div class="card">
+                <h3>Duka la Dawa (Pharmacy)</h3>
+                <p>Simamia orodha ya dawa, tarehe za kuisha muda (expiry dates), mauzo ya kila siku, na faida bila kupoteza hesabu hata moja.</p>
+            </div>
+            <div class="card">
+                <h3>Duka la Vifaa vya Ujenzi (Hardware)</h3>
+                <p>Fuatilia mizigo mikubwa na midogo, mauzo ya jumla na rejareja, madeni ya wateja, na tahadhari stoo inapokaribia kuisha.</p>
+            </div>
+            <div class="card">
+                <h3>Saluni za Kike</h3>
+                <p>Panga ratiba za wateja, rekodi huduma zilizotolewa, kamisheni za wafanyakazi, na matumizi ya vifaa vya saluni.</p>
+            </div>
+            <div class="card">
+                <h3>Stationery & Huduma za Ofisi</h3>
+                <p>Simamia mauzo ya vifaa vya shule na ofisini, huduma za kuchapisha (printing/photocopy), na mapato ya kila siku kwa usahihi.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="section-title">
+            <h2>Kwa Nini Utumie AVALON INVESTMENT?</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-item">
+                <h4>Usalama wa Taarifa</h4>
+                <p>Data zako zote zinahifadhiwa mtandaoni kwa usalama wa hali ya juu.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Ripoti za Papo Hapo</h4>
+                <p>Pata muhtasari wa mauzo, matumizi, na faida halisi kwa kubonyeza kitufe kimoja.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Inafanya Kazi Kwenye Simu</h4>
+                <p>Simamia duka au ofisi yako ukiwa safarini kupitia simu yako ya mkononi au kompyuta.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>AVALON INVESTMENT</strong> — Huduma za Wakala & Usimamizi wa Biashara Tanzania</p>
+        <p>Simu / WhatsApp: +255 XXX XXX XXX</p>
+        <p style="font-size: 0.85rem; margin-top: 1rem;">&copy; 2026 Avalon Investment. Haki zote zimehifadhiwa.</p>
+    </footer>
+
+</body>
+</html>
